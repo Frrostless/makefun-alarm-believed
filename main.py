@@ -2,12 +2,13 @@
 """Alarm clock excuse entry for make.fun.
 
 The bounty asks for one line an alarm clock would believe, capped at
-140 characters. This build ships version 3, the witness variant.
+140 characters. This build ships version 4, the deal variant, entered
+as the alternate to version 3.
 """
 
 import os
 
-ENTRY_LINE = "My alarm clock saw everything: I said 7:15 at 6:30, 6:39, and 6:48, and it waited until 7:15 to tell anyone."
+ENTRY_LINE = "My alarm clock would vouch for me: it watched me pick 7:15 at 6:30, 6:39, and 6:48, then ring at 7:15 like we had a deal."
 
 
 def emit(text):
