@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
 """The Alarm Clock Believed It — a one-line late excuse in ≤140 characters.
 
-Version 1: Would vouch for me
-"""
+Version 3: Saw everything. The clock watched the 7:15 promise get renewed at 6:30, 6:39, and 6:48, believed it every time, and waited until 7:15 to tell anyone."""
 
 import os
 
-LINE = "My alarm clock would vouch for me: it watched me choose 7:15 at 6:30, 6:39, and 6:48."
+LINE = "My alarm clock saw everything: I said 7:15 at 6:30, 6:39, and 6:48, and it waited until 7:15 to tell anyone."
 
 
 def main():
