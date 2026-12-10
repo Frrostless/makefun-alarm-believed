@@ -1,23 +1,25 @@
 #!/usr/bin/env python3
-"""The Alarm Clock Believed It — a one-line late excuse in 140 characters or fewer.
+"""Alarm clock excuse entry for make.fun.
 
-Version 4: Like we had a deal. The vouch line plus its second beat: after the 6:30, 6:39, and 6:48 renewals, the clock rang at 7:15 like the two of us had a deal. Judging simulation against the brief (both orders) picked this line over version 1; it is entered as an alternate to version 3."""
+The bounty asks for one line an alarm clock would believe, capped at
+140 characters. This build ships version 3, the witness variant.
+"""
 
-LINE = "My alarm clock would vouch for me: it watched me pick 7:15 at 6:30, 6:39, and 6:48, then ring at 7:15 like we had a deal."
+import os
+
+ENTRY_LINE = "My alarm clock saw everything: I said 7:15 at 6:30, 6:39, and 6:48, and it waited until 7:15 to tell anyone."
 
 
-def main() -> None:
-    assert 1 <= len(LINE) <= 140, len(LINE)
-    try:
-        import os
-
-        os.makedirs("/output", exist_ok=True)
-        path = "/output/entry.txt"
-    except OSError:
-        path = "entry.txt"
-    with open(path, "w", encoding="utf-8") as f:
-        f.write(LINE + "\n")
+def emit(text):
+    target = "/output/entry.txt"
+    folder = os.path.dirname(target)
+    if not os.path.isdir(folder):
+        target = "entry.txt"
+    with open(target, "w", encoding="utf-8") as handle:
+        handle.write(text)
 
 
 if __name__ == "__main__":
-    main()
+    if not 1 <= len(ENTRY_LINE) <= 140:
+        raise SystemExit("entry line outside the 1..140 character cap")
+    emit(ENTRY_LINE)
